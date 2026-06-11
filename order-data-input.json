@@ -1,0 +1,13 @@
+{
+  "orders": [
+    { "latitude": 324.0, "longitude": 345.0, "orderid": 1 },
+    { "latitude": 324.0, "longitude": 346.0, "orderid": 2 },
+    { "latitude": 325.0, "longitude": 347.0, "orderid": 3 },
+    { "latitude": 325.0, "longitude": 347.0, "orderid": 4 }
+  ],
+  "distributionCenters": {
+    "latitude": 324.0,
+    "longitude": 345.0,
+    "numberOfDrones": 2
+  }
+}

@@ -1,0 +1,15 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Ignore output file of DroneRouterService
+routes-output.json
